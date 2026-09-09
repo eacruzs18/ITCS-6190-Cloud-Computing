@@ -133,10 +133,10 @@ docker compose up
 
 
 ## Learning Outcomes
-⚬	Manage Container States: Practice creating, starting, stopping, restarting, and cleaning up containers and their persistent storage without data loss.
-⚬	Core Runtime Operations: Run workloads in isolated environments, map host ports to expose services, inject configs via environment variables, and debug active processes using docker exec.
-⚬	Image & Resource Handling: Pull, inspect, and optimize images from registries while controlling container memory and CPU limits.
-⚬	Multi-Service Networking: Connect independent containers across private virtual networks and coordinate them using tools like Docker Compose.
+* Manage Container States: Practice creating, starting, stopping, restarting, and cleaning up containers and their persistent storage without data loss.
+* Core Runtime Operations: Run workloads in isolated environments, map host ports to expose services, inject configs via environment variables, and debug active processes using docker exec.
+* Image & Resource Handling: Pull, inspect, and optimize images from registries while controlling container memory and CPU limits.
+* Multi-Service Networking: Connect independent containers across private virtual networks and coordinate them using tools like Docker Compose.
 
 
 
