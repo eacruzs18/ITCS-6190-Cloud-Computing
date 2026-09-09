@@ -108,7 +108,7 @@ CMD ["flask", "run"]
 ```
 
 
-4. Definse services
+4. Define services
 ```bash
 services:
   web:
@@ -121,15 +121,15 @@ services:
     image: "redis:alpine"
 ```
    
-6. Build and run the appplication
+5. Build and run the application
 ```bash
 docker compose up
 ```
 
 
-8. Open the application in a browser and refresh a few times. To stop the stack press Ctrl + C
+6Open the application in a browser and refresh a few times. To stop the stack press Ctrl + C
 
-    http://localhots:8000
+    http://localhost:8000/
 
 
 ## Learning Outcomes
